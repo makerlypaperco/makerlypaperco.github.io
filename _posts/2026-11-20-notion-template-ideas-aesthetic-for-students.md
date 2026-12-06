@@ -61,10 +61,10 @@ The sample week shows how to fill in the template. It gives you a clear example 
 
 ## If you would rather not build it yourself
 
-The Aesthetic Planner Kit includes a minimalist Notion template with color-coded blocks, task trackers, and study goals to help you stay organized.
+The Aesthetic Planner Kit is no longer for sale. If you would rather start on paper, the Free 2027 Goal Plan Page is a one-page printable for writing three 2027 goals, in US Letter and A4.
 
-**[See the Aesthetic Planner Kit on Gumroad](https://makerlypaperco.gumroad.com/l/ojkgiz?utm_source=blog&utm_medium=organic&utm_campaign=aesthetic-planner-kit-202611&utm_content=blog1)**
+**[Get the free 2027 Goal Plan Page on Gumroad](https://makerlypaperco.gumroad.com/l/free-2027-goal-plan-page?utm_source=blog&utm_medium=organic&utm_campaign=free-2027-goal-plan-page-202612&utm_content=blog-notion-aesthetic)**
 
-*Disclosure: I made the template linked above (Makerly Paper Co.).*
+*Disclosure: I made the free page linked above (Makerly Paper Co.).*
 
 *How this guide was made: Makerly Paper Co. drafted it with help from an AI model, working from the notes of the template it describes, and checked it against our publishing rules before it went live.*

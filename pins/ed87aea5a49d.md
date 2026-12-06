@@ -1,13 +1,13 @@
 ---
-title: "Customize Your Deck for Your Startup"
-description: "Fully customizable to fit your startup’s unique needs and industry. Whether you're a seasoned founder or just starting out, the simple, direct language makes it easy to build confidence in your pitch. I made Startup Pitch Deck Grid. Get it on Gumroad."
+title: "Free 2027 Goal Plan Page, Printable US Letter and A4"
+description: "The Startup Pitch Deck Grid is no longer for sale. If you want a simple paper start for 2027, the Free 2027 Goal Plan Page is a one-page printable for writing three goals, in US Letter and A4."
 date: 2026-12-01 16:00:07 +0000
 board: "Small Business Templates"
 pin_image: "/assets/pins/rss-ed87aea5a49d.png"
 image: "/assets/pins/rss-ed87aea5a49d.png"
 alt: "A slide showing the team section with founder bios, highlighting how the template supports customization for different industries."
-cta_url: "https://makerlypaperco.gumroad.com/l/startup-pitch-deck-grid?utm_source=pinterest&utm_medium=social&utm_campaign=startup-pitch-deck-grid-202611-claude&utm_content=pin3"
-cta_label: "See it on Gumroad"
+cta_url: "https://makerlypaperco.gumroad.com/l/free-2027-goal-plan-page?utm_source=pinterest&utm_medium=social&utm_campaign=free-2027-goal-plan-page-202612&utm_content=pin-redirect-ed87aea5a49d"
+cta_label: "Get the free page on Gumroad"
 permalink: /pins/ed87aea5a49d/
 ---
-Fully customizable to fit your startup’s unique needs and industry. Whether you're a seasoned founder or just starting out, the simple, direct language makes it easy to build confidence in your pitch. I made Startup Pitch Deck Grid. Get it on Gumroad.
+The Startup Pitch Deck Grid is no longer for sale. If you want a simple paper start for 2027, the Free 2027 Goal Plan Page is a one-page printable for writing three goals, in US Letter and A4.
